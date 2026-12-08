@@ -1,0 +1,7 @@
+ 1027  python client.py     --source ./input_images/     --query "female person"     --output ./dataset     --format yolo
+ 1028  clear
+ 1029  ifconfig
+ 1030  ip \a
+ 1031  curl http://127.0.0.1:8000/
+ 1032  curl http://127.0.0.1:8000/detect
+ 1033  history
